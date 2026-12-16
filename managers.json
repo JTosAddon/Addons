@@ -160,6 +160,9 @@
 		},
 		{
 			"repo" : "8mada-8ma/TOSAddon"
+		},
+		{
+			"repo" : "rinodrops/TOSAddon"
 		}
 	]
 }
